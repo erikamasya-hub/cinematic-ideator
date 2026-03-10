@@ -1,0 +1,9 @@
+# Jangan ikut deploy (dev/test saja)
+src/test
+*.test.ts
+*.test.tsx
+vitest.config.ts
+.env
+.env.*
+!.env.example
+api-keys.json
